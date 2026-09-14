@@ -24,6 +24,9 @@
 
 ### 🌱 最近在做
 
+**[codex-human-review](https://github.com/li-keli/codex-human-review)** — Codex 富文本人工复核插件  
+在内置浏览器中逐项作出决定，支持选项追问、动态问题队列、无操作计时与本地通知；灵感来自 pi-interview。
+
 **[RepoGrove](https://github.com/li-keli/RepoGrove)** — 微服务多仓 AI Coding Agent 实战基架  
 声明式 workspace · Git worktree · OpenSpec · CodeGraph · Skills · 安全门禁
 
