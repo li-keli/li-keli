@@ -17,18 +17,18 @@
 
 - 专注 **后端与平台工程**：微服务治理、可观测性、工程效能
 - 参与开源 **[douyu/jupiter](https://github.com/douyu/jupiter)**（治理导向的 Go 微服务框架，4.5k+ ★）
-- 当前探索 **多仓 AI Coding Agent 工作流**：上下文、安全门禁与可复用 Skill
+- 近期主力维护 **[Plannotator · OMP 中文版](https://github.com/li-keli/plannotator)**，关注 AI 生成方案的批注与代码评审
 - 技术栈覆盖 **Go · C#/.NET · Python · gRPC · DevOps**
 
 ---
 
 ### 🌱 最近在做
 
+**[Plannotator](https://github.com/li-keli/plannotator)** — 为 Oh My Pi（OMP）维护的中文分支  
+用中文批注方案、评审代码，直接预览方案里的 SVG 图。执行清单可按需收起，也支持在旧版 GitLab 上打开评审。
+
 **[codex-human-review](https://github.com/li-keli/codex-human-review)** — Codex 富文本人工复核插件  
 在内置浏览器中逐项作出决定，支持选项追问、动态问题队列、无操作计时与本地通知；灵感来自 pi-interview。
-
-**[RepoGrove](https://github.com/li-keli/RepoGrove)** — 微服务多仓 AI Coding Agent 实战基架  
-声明式 workspace · Git worktree · OpenSpec · CodeGraph · Skills · 安全门禁
 
 ---
 
@@ -36,7 +36,7 @@
 
 | 项目 | 说明 | 技术 |
 |:-----|:-----|:-----|
-| **[RepoGrove](https://github.com/li-keli/RepoGrove)** | 多仓 AI Agent 工作流 playbook：分层上下文与高风险操作门禁 | Shell · Agent Skills |
+| **[RepoGrove](https://github.com/li-keli/RepoGrove)**（近期暂停维护） | 多仓 AI Agent 工作流 playbook：分层上下文与高风险操作门禁 | Shell · Agent Skills |
 | **[AspnetCoreApiDoc](https://github.com/li-keli/AspnetCoreApiDoc)** | ASP.NET Core 自动生成支持 Protobuf 的 API 文档框架 | C# · .NET Core |
 | **[Robot_NLP](https://github.com/li-keli/Robot_NLP)** | 基于 Keras 的企业智能问答机器人 | Python · NLP |
 | **[DevOps-WiKi](https://github.com/li-keli/DevOps-WiKi)** | 从 0 到 1 的后端架构与 DevOps / 微服务实践笔记 | Architecture |
